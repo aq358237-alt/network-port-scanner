@@ -1,0 +1,5 @@
+# NetScan uses only Python standard library — no pip install needed.
+# Python 3.7+ required.
+#
+# If you want to run tests:
+#   python3 test_scanner.py

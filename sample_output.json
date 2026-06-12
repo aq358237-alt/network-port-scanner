@@ -1,0 +1,34 @@
+{
+  "scan_info": {
+    "target_ip": "45.33.32.156",
+    "hostname": "scanme.nmap.org",
+    "scan_time": "2026-06-10T14:32:11.482103",
+    "total_open": 4
+  },
+  "open_ports": [
+    {
+      "port": 22,
+      "service": "SSH",
+      "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13",
+      "note": "SSH - Check for weak credentials / old version"
+    },
+    {
+      "port": 80,
+      "service": "HTTP",
+      "banner": "HTTP/1.1 200 OK",
+      "note": "HTTP - Check for web vulnerabilities"
+    },
+    {
+      "port": 9929,
+      "service": "Unknown",
+      "banner": "",
+      "note": ""
+    },
+    {
+      "port": 31337,
+      "service": "Unknown",
+      "banner": "",
+      "note": ""
+    }
+  ]
+}
